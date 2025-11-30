@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import './slider.css';
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-sakura-500 hover:bg-sakura-600 text-white px-6 py-3 rounded-lg font-medium transition-all duration-200 transform hover:scale-105 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-zen-50 text-zen-700 px-6 py-3 rounded-lg font-medium transition-all duration-200 transform hover:scale-105 border border-zen-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl shadow-xl border border-zen-100 p-6 transition-all duration-300 hover:shadow-2xl;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-zen-200 rounded-lg focus:ring-2 focus:ring-sakura-500 focus:border-transparent transition-all duration-200 bg-white;
+  }
+  
+  .interest-card {
+    @apply relative p-6 rounded-xl border-2 border-transparent hover:border-sakura-300 cursor-pointer transition-all duration-200 transform hover:scale-105 bg-white shadow-lg hover:shadow-xl;
+  }
+  
+  .interest-card.selected {
+    @apply border-sakura-500 bg-sakura-50 ring-2 ring-sakura-500 ring-opacity-50;
+  }
+}

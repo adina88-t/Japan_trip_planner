@@ -1,0 +1,42 @@
+/* Custom slider styling */
+.slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: linear-gradient(to right, #e85d5d 0%, #e85d5d var(--value), #d1d5db var(--value), #d1d5db 100%);
+  height: 8px;
+  border-radius: 9999px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #e85d5d;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(232, 93, 93, 0.3);
+  transition: all 0.3s ease;
+}
+
+.slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(232, 93, 93, 0.4);
+}
+
+.slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #e85d5d;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 2px 8px rgba(232, 93, 93, 0.3);
+}
+
+.slider::-moz-range-thumb:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(232, 93, 93, 0.4);
+}
